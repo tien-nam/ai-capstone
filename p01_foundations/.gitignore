@@ -1,0 +1,13 @@
+.DS_Store
+.ipynb_checkpoints/
+__pycache__/
+.venv/
+venv/
+*.pyc
+data/online_retail.zip
+
+.DS_Store
+.Rhistory
+__MACOSX/
+.ipynb_checkpoints/
+__pycache__/
