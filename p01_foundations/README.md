@@ -49,12 +49,10 @@ I would encode categorical variables, normalize numeric inputs using training-se
 
 An agent could call approved functions for ingestion, schema validation, quality auditing, EDA, and report generation. It should log every action, stop or request human review when schemas or business rules are unclear, and never silently alter transaction amounts or invent missing identifiers.
 
-## Version-control evidence
+## Git and GitHub
 
-The submitted repository should be named `ai-programming-foundations-project`, include multiple meaningful commits, and contain at least one development branch in addition to `main`. GitHub history must reflect the student's actual work and cannot be manufactured inside this archive.
+- Repository: https://github.com/tien-nam/ai-capstone
+- Main branch: https://github.com/tien-nam/ai-capstone/tree/main
+- Development branch: https://github.com/tien-nam/ai-capstone/tree/development
 
-## GitHub integration status
-
-Master repository: https://github.com/tien-nam/msc-artificial-intelligence
-
-Target path: `capstone/p01_foundations/`. The legacy P01 repository and its development branch currently contain Titanic data, not this Online Retail submission. Do not use those links as evidence for this version. After integrating this package, create or verify a development branch containing the Online Retail workflow and record its exact URL before resubmission.
+Development and testing take place on `development`. Verified changes are merged into `main`.
