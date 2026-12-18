@@ -16,4 +16,3 @@ text_columns = {
 source = pd.read_excel(workbook, dtype=text_columns, engine="openpyxl")
 source.to_csv(csv, index=False, encoding="utf-8", lineterminator="\n")
 print(f"Wrote {len(source):,} rows and {len(source.columns)} columns to {csv.name}.")
-
