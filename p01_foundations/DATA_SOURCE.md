@@ -12,3 +12,5 @@
 - **Observed shape after loading:** 541,909 rows and 8 source columns
 
 The source workbook is retained unchanged for reproducibility. Derived flags and analysis views are created in the notebook rather than written over the source file.
+
+Run `python prepare_dataset.py` from this folder to derive the UTF-8 CSV from the original workbook. The conversion retains the source columns and row order. The generated CSV is ignored by Git and is the notebook input.
