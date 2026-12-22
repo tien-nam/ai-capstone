@@ -1,4 +1,4 @@
-﻿import nbformat as nbf
+import nbformat as nbf
 
 nb = nbf.v4.new_notebook()
 
@@ -283,6 +283,27 @@ plt.tight_layout()
 plt.show()
 
 display(primary)
+"""),
+
+    md("""## Additional robustness analysis
+
+Evaluate whether the primary association remains
+consistent across years, negative-sales treatment,
+extreme observations and alternative weighting.
+
+The 2017 observation period ends on August 15.
+"""),
+
+    code("""run_script("robustness_analysis.py")
+
+robustness = pd.read_csv("robustness_results.csv")
+weighting = pd.read_csv("weighting_sensitivity_results.csv")
+
+display(robustness)
+display(weighting)
+
+assert len(df) == 415309
+assert robustness["status"].eq("OK").all()
 """),
 
     md("""## 9. Interpretation for a nontechnical audience
