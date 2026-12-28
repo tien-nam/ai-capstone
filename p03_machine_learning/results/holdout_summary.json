@@ -1,0 +1,195 @@
+{
+  "scope": "research evaluation of reported USDA terminal market tomato low quotes",
+  "deployment_ready": false,
+  "training_year": 2024,
+  "development_year": 2025,
+  "holdout_report_dates": [
+    "2026-01-02",
+    "2026-12-23"
+  ],
+  "development_replay": {
+    "eligible": 32403,
+    "scored": 32362,
+    "abstained": 41,
+    "coverage": 0.9987346850600253,
+    "metrics": {
+      "hierarchical_median": {
+        "n": 32362,
+        "mae": 7.9528802298992645,
+        "rmse": 9.684305607709645,
+        "r_squared": -0.81382685798709
+      },
+      "hist_gradient_boosting": {
+        "n": 32362,
+        "mae": 8.315077478192531,
+        "rmse": 11.043601243682573,
+        "r_squared": -1.3587411857673732
+      }
+    },
+    "support_tiers": {
+      "market_package_origin_organic": 30461,
+      "package_organic": 739,
+      "insufficient_package_organic_history": 41,
+      "market_package_organic": 1162
+    }
+  },
+  "holdout": {
+    "raw_rows": 38599,
+    "exact_duplicates_removed": 3,
+    "missing_target_or_key": 344,
+    "eligible": 38252,
+    "scored": 37679,
+    "abstained": 573,
+    "coverage": 0.985020391090662,
+    "metrics": {
+      "hierarchical_median": {
+        "n": 37679,
+        "mae": 11.97343546803259,
+        "rmse": 17.081148023509126,
+        "r_squared": -0.040590500155538445
+      },
+      "hist_gradient_boosting": {
+        "n": 37679,
+        "mae": 11.123010127238725,
+        "rmse": 15.929452741625322,
+        "r_squared": 0.09500234077960823
+      }
+    },
+    "support_tiers": {
+      "market_package_origin_organic": 30486,
+      "market_package_organic": 5659,
+      "package_organic": 1534,
+      "insufficient_package_organic_history": 573
+    }
+  },
+  "selected_subgroups": [
+    {
+      "dimension": "location",
+      "value": "Los Angeles, California",
+      "display_label": "Los Angeles",
+      "eligible": 2482,
+      "scored": 2172,
+      "abstained": 310,
+      "coverage": 0.8751007252215954,
+      "sparse": false,
+      "metrics": {
+        "hierarchical_median": {
+          "n": 2172,
+          "mae": 12.69037753222836,
+          "rmse": 20.155395957108986,
+          "r_squared": -0.15769332320884888
+        },
+        "hist_gradient_boosting": {
+          "n": 2172,
+          "mae": 11.429928033709977,
+          "rmse": 17.475890831547275,
+          "r_squared": 0.12965887320683445
+        }
+      }
+    },
+    {
+      "dimension": "origin",
+      "value": "Canada",
+      "display_label": "Canada origin",
+      "eligible": 8909,
+      "scored": 8689,
+      "abstained": 220,
+      "coverage": 0.975305870468066,
+      "sparse": false,
+      "metrics": {
+        "hierarchical_median": {
+          "n": 8689,
+          "mae": 9.485700310737714,
+          "rmse": 12.861763867735595,
+          "r_squared": -0.3411234774631484
+        },
+        "hist_gradient_boosting": {
+          "n": 8689,
+          "mae": 9.554195439137036,
+          "rmse": 12.646821849761448,
+          "r_squared": -0.29667310507342903
+        }
+      }
+    },
+    {
+      "dimension": "origin",
+      "value": "Florida",
+      "display_label": "Florida origin",
+      "eligible": 7208,
+      "scored": 7208,
+      "abstained": 0,
+      "coverage": 1.0,
+      "sparse": false,
+      "metrics": {
+        "hierarchical_median": {
+          "n": 7208,
+          "mae": 18.07910654827969,
+          "rmse": 23.588377934880963,
+          "r_squared": -0.3827154471339944
+        },
+        "hist_gradient_boosting": {
+          "n": 7208,
+          "mae": 16.82812136118634,
+          "rmse": 22.304059144244075,
+          "r_squared": -0.23624479420406952
+        }
+      }
+    },
+    {
+      "dimension": "package",
+      "value": "10 lb cartons",
+      "display_label": "10 lb cartons",
+      "eligible": 1069,
+      "scored": 1069,
+      "abstained": 0,
+      "coverage": 1.0,
+      "sparse": false,
+      "metrics": {
+        "hierarchical_median": {
+          "n": 1069,
+          "mae": 7.770813844714687,
+          "rmse": 9.623623296388692,
+          "r_squared": -0.0019255548648635656
+        },
+        "hist_gradient_boosting": {
+          "n": 1069,
+          "mae": 8.652685292830109,
+          "rmse": 10.475957290905262,
+          "r_squared": -0.18725952520356204
+        }
+      }
+    },
+    {
+      "dimension": "package",
+      "value": "15 lb flats",
+      "display_label": "15 lb flats",
+      "eligible": 3956,
+      "scored": 3956,
+      "abstained": 0,
+      "coverage": 1.0,
+      "sparse": false,
+      "metrics": {
+        "hierarchical_median": {
+          "n": 3956,
+          "mae": 10.900530839231546,
+          "rmse": 14.600413705927188,
+          "r_squared": -0.4318858568387818
+        },
+        "hist_gradient_boosting": {
+          "n": 3956,
+          "mae": 10.863597721695681,
+          "rmse": 14.214169698185922,
+          "r_squared": -0.3571288033321425
+        }
+      }
+    }
+  ],
+  "fingerprints": {
+    "development_evidence_sha256": "390d385e5dfd4966b5bb321205944983b76e6b26464f1afa53f11a3d62cf2f8f",
+    "freeze_sha256": "3a98b66a1e47b1caa8bcf8c449fc43f8f1e873970415a0376d49209cb09a20a3",
+    "models_sha256": "7e7e49a16e98d83f6a94f3e41db40c1f81d4845c4f824275b570cbc839aca484",
+    "holdout_aggregate_sha256": "3e62eab97eae71ac67d574dcde2ddf85ff8517df49c39a305c55b50d4fc36a98",
+    "holdout_archive_sha256": "c02052cc8d18356b356459e4b5e1ebe6eea314affe1b3622fa9eae8766abd7ff",
+    "holdout_csv_sha256": "5407b64e3e2f0d9f4b0794077337733e47575cd19a07b4c902ac912f66b36288"
+  }
+}

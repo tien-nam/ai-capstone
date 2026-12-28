@@ -17,7 +17,7 @@ For each claimed result, state the artifact, split, metric, limitations and stud
 
 | Evidence | What the student can substantiate | What remains open |
 |---|---|---|
-| [P03 development diagnostics](../p03_machine_learning/DIAGNOSTICS.md) | Legacy median scored 68.63% of rows, with MAE 9.309 and R-squared -1.852. The hierarchical median covered 99.87% and improved paired MAE to 8.193 from 9.309. Negative R-squared and subgroup regressions remain. Both tree candidates lost to the hierarchy on the expanded common cohort. | 2026 final evaluation and deployment suitability. |
+| [P03 development diagnostics](../p03_machine_learning/DIAGNOSTICS.md) | Legacy median scored 68.63% of rows, with MAE 9.309 and R-squared -1.852. The hierarchical median covered 99.87% and improved paired MAE to 8.193 from 9.309. Negative R-squared and subgroup regressions remain. Both tree candidates lost to the hierarchy on the expanded common cohort. | Explain why the 2026 ranking differs. Operational suitability remains unverified. |
 | [P05 checkpoint replay](../p05_generative_ai/results/approved_bf16_v3/reverification.json) | Epoch 3 reproduced validation perplexity 7.306106. Held-out perplexity from the frozen run fell 44.40% relative to the pretrained baseline. The protocol verified the selected checkpoint and old logs. | Student-authored qualitative assessment and factual-consistency evidence. |
 | [P07 integration design](../p07_integrated_ai/SYSTEM_DESIGN.md) | Diagnostic artifacts are usable as evidence. Missing and failed components are explicit. The workflow escalates incompatible price ranges and preserves source identifiers. | Real end-to-end market traces and at least one additional evidenced component. |
 
@@ -29,3 +29,7 @@ For each claimed result, state the artifact, split, metric, limitations and stud
 4. How do chronological splits and train-only preprocessing prevent leakage? Which leakage risks remain?
 5. What happens if an export, package identifier or market-data component is missing?
 6. Why must a source-backed human review override fluent generated recommendations?
+
+## P03 final 2026 evidence card
+
+[Final evaluation and figures](../p03_machine_learning/FINAL_EVALUATION_REVIEW.md) record 37,679 paired scored rows and 98.50% shared coverage. HGB MAE/RMSE/R2 were 11.123/15.929/0.095, versus 11.973/17.081/-0.041 for the hierarchical median. HGB had worse Canada-origin and 10 lb carton MAE. Florida-origin R2 was negative for both, and Los Angeles had 310 eligible abstentions. Explain the ranking reversal without asserting a cause, and explain why these numbers do not establish deployment readiness. The verified P07 link is diagnostic evidence and does not add a real procurement component.

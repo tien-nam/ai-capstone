@@ -6,10 +6,10 @@
         "artifact":  null
     },
     {
-        "sha256":  "390d385e5dfd4966b5bb321205944983b76e6b26464f1afa53f11a3d62cf2f8f",
+        "sha256":  "8a3303e80e0b744b20a7ae2066e125cc61556a0b9ace091cec030ca40c294da8",
         "project":  "P03",
-        "capability":  "development-only hierarchical baseline and paired candidate comparisons",
-        "artifact":  "p03_machine_learning/development_diagnostics.json"
+        "capability":  "diagnostic-only wholesale tomato development and frozen holdout evidence",
+        "artifact":  "p03_machine_learning/results/holdout_summary.json"
     },
     {
         "sha256":  null,
