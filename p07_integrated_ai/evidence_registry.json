@@ -1,0 +1,32 @@
+[
+    {
+        "sha256":  null,
+        "project":  "P02",
+        "capability":  "matched USDA retail price analysis",
+        "artifact":  null
+    },
+    {
+        "sha256":  "390d385e5dfd4966b5bb321205944983b76e6b26464f1afa53f11a3d62cf2f8f",
+        "project":  "P03",
+        "capability":  "development-only hierarchical baseline and paired candidate comparisons",
+        "artifact":  "p03_machine_learning/development_diagnostics.json"
+    },
+    {
+        "sha256":  null,
+        "project":  "P04",
+        "capability":  "weekly shipment-volume forecast",
+        "artifact":  null
+    },
+    {
+        "sha256":  "c533270d6b58cc8ffb6e176be337831819d735f07f67da80b978ff1ae3cffcfe",
+        "project":  "P05",
+        "capability":  "paired validation and held-out causal language model scores",
+        "artifact":  "p05_generative_ai/results/approved_bf16_v3/result.json"
+    },
+    {
+        "sha256":  null,
+        "project":  "P06",
+        "capability":  "real shipping-point procurement trace",
+        "artifact":  null
+    }
+]
