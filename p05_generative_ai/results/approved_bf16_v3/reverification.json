@@ -1,0 +1,29 @@
+{
+  "selected": "epoch-3",
+  "checkpoint_weights": {
+    "model.safetensors": "2f94d55a47432a47c2b0b64b9dcda7be8aee4305ddfd3decba82568aa2a2b9f1"
+  },
+  "run_history_sha256": "f47b26efb523ed56e1aa963ed93102f07ff9c4ee673d689b15453b80beafe190",
+  "validation_replay": {
+    "sequences": 206,
+    "targets": 34542,
+    "nll_sum": 68694.03726196289,
+    "nll_per_token": 1.9887104759991572,
+    "perplexity": 7.306106285729142,
+    "seconds": 4.847583800088614,
+    "peak_allocated_bytes": 1124641792,
+    "peak_reserved_bytes": 2787115008
+  },
+  "relative_improvements": {
+    "validation": {
+      "nll_reduction_percent": 23.516839686755265,
+      "perplexity_reduction_percent": 45.74545580770584
+    },
+    "test": {
+      "nll_reduction_percent": 21.764260928890145,
+      "perplexity_reduction_percent": 44.39948832331974
+    }
+  },
+  "training_wall_seconds": 179.46895659994334,
+  "peak_training_gib": 5.357409954071045
+}

@@ -221,3 +221,12 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+/P05_USDA_Corpus_Starter/
+/P05_USDA_Corpus_Starter.zip
+
+/p02_statistics/data/usda/
+/p03_machine_learning/data/
+/p04_deep_learning/data/
+/p06_agentic_ai/data/
+/local_evidence/

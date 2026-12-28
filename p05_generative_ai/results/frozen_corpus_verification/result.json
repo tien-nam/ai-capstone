@@ -1,0 +1,200 @@
+{
+  "mode": "verify",
+  "config": {
+    "model_revision": "93efa2f097d58c2a74874c7e644dbc9b0cee75a2",
+    "corpus": "data/processed/corpus_v3_tokenized",
+    "seed": 2026,
+    "batch_size": 2,
+    "learning_rate": 2e-05,
+    "epochs": 3,
+    "prompts": [
+      "U.S. fresh vegetable imports increased because",
+      "The outlook for dry edible pea production depends on",
+      "For the 2025 marketing year, the average price of potatoes was"
+    ],
+    "max_new_tokens": 48
+  },
+  "python": "3.12.16",
+  "dependencies": {
+    "torch": "2.11.0+cu128",
+    "transformers": "5.27.1",
+    "tokenizers": "0.23.3",
+    "huggingface-hub": "2.8.0",
+    "pymupdf": "2.3",
+    "safetensors": "0.8.0"
+  },
+  "experiment_script_sha256": "b80494ccdd49ce4ef59d347d8a82fd5ec86bfb5a3a013aae2d2a8c1f7de58ddf",
+  "pdfs": 18,
+  "unique_pdfs": 17,
+  "years": [
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+  ],
+  "pdf_sha256": {
+    "VGS-364.pdf": "5449955b9488d3d04813f7ac580a11de44f0defa3aea7b5066d724cbc8813ce4",
+    "VGS-365 (1).pdf": "8e0447221ee6da545f8fbc61a24326382fc85dedd146062ccf06d4eaf3539d16",
+    "VGS-365.pdf": "8e0447221ee6da545f8fbc61a24326382fc85dedd146062ccf06d4eaf3539d16",
+    "VGS-366.pdf": "92ba377bd77b6b3ad295baf9c32cd1c31d789b4b977915090ca85ee88a30193f",
+    "VGS-367.pdf": "dda9a8d1d4143b6697f63fa31764d901966edf7c99aece2345f44d8b83110b46",
+    "VGS-368.pdf": "2848d29b10f450d62d5d8038b97b3ab8cbbc39d9f9ecd5b57a15b96e26557580",
+    "VGS-369.pdf": "4da3582877318faf74bf47e12d1431173ede10545bc4134ee949d74021a57a2e",
+    "VGS-370.pdf": "12446b7f11ecbabbd81bd2835d17a755fc176ad6005756a593470da1d883eb8e",
+    "VGS-371.pdf": "dbcb5e8c79f5cdca952f2d6c8fe5b82c8abd792c87a147143be0830cc62582cb",
+    "VGS-372.pdf": "562b930d5d0a0c951e39f65a4e02815ffd0f8b93ebaf0637609fa51a97923f55",
+    "VGS-373.pdf": "dad96acbbbbcc061a0b9f0b15d8ef4912c130d1c960b3338ee3aa5879864f4f5",
+    "VGS-374.pdf": "14aa04fb4bb69bf2ac62636ab881fe6d648c3bc906bc91c26be8dd6e9a74facb",
+    "VGS-375.pdf": "56f046be4c07c68ad0e6a49fc343d1eda2c25193070b7ff81d3655513c9d6ca6",
+    "VGS-376.pdf": "b7feac416a7b076982cd662425a50513f1f91b16a22a4fb75e5add7d272f9e57",
+    "VGS-377.pdf": "29443bf9651c0aee588464686a8e5eab25e5f5b2e1fbc52cb64927be4d6bdd79",
+    "VGS-378.pdf": "8bbeaf52a6c8d83fa2ff18b5d9ace8a34a216872776579bbab0e637942c6afd7",
+    "VGS-379.pdf": "d4f2b2a8b0545f4498f6b4942f4fcaa89236e98f050555ed6dcbee5dd9613275",
+    "VGS-380.pdf": "b0e3f9c727f687cfd5328f304ebf966a0d0b48a13f67d8578fac7b400c33cff5"
+  },
+  "counts": {
+    "train": {
+      "blocks": 1186,
+      "sequences": 1196,
+      "content_tokens": 170529,
+      "max_length": 508
+    },
+    "validation": {
+      "blocks": 204,
+      "sequences": 206,
+      "content_tokens": 34542,
+      "max_length": 483
+    },
+    "test": {
+      "blocks": 234,
+      "sequences": 234,
+      "content_tokens": 35039,
+      "max_length": 423
+    }
+  },
+  "leakage": {
+    "text_pairs": 0,
+    "token_pairs": 0
+  },
+  "artifact_sha256": {
+    "manifest.json": "3be4578caa24e69240b43b2b7211abd776922cc4421b2939bd365e6bdb8e0f55",
+    "summary.json": "5c898859de0f959aa7f0af57d7691b58e78d6f26dc63f3123a41f3e56a09f509",
+    "train.jsonl": "2300c3b0fcd55616b48ca695eed6e89f200ce95daad6958fe0dab98afaceb22e",
+    "train_tokens.jsonl": "087dfa253629d8c3d33e0b2e726e489bb92eba30f82fff9ae9e1fe5524a4efe6",
+    "validation.jsonl": "dd44596bebb7985140591a6bb2a9185afce0198bb626767065a993f7cca14829",
+    "validation_tokens.jsonl": "32ba48bde591c45e78e79c841a375070ce93c2f2df136393114089278502e8ba",
+    "test.jsonl": "10b19897391b3d054126ad791e636e1feba48135a949e0f96a9b1a39613c3e07",
+    "test_tokens.jsonl": "8b623b23e5820b1695f39f8b8cf03953267661f5138d2a72fb8a54dbf69e8238"
+  },
+  "preparation_script_sha256": "b87040f7c84554b7d2048dc13037d428fb2148c18ba796649b3036fac0c1b153",
+  "preprocessing": {
+    "pymupdf": "2.3",
+    "files": 18,
+    "unique_documents": 17,
+    "duplicate_files": 1,
+    "candidate_blocks": 1679,
+    "retained_blocks": 1624,
+    "removed_exact": 8,
+    "removed_near": 19,
+    "removed_cross_split": 12,
+    "remaining_cross_split_matches": 0,
+    "thresholds": {
+      "word_shingle_size": 5,
+      "jaccard": 0.8,
+      "containment": 0.9,
+      "min_shared": 20
+    },
+    "tokenization": {
+      "status": "completed",
+      "model": "HuggingFaceTB/SmolLM2-135M",
+      "requested_revision": null,
+      "tokenizer_sha256": "7e0b8f35ca7f836d92d824d9e3db5747c22d9a1e2753ccf2ec9af24a8614e979",
+      "transformers": "5.27.1",
+      "vocab_size": 49152,
+      "max_length": 512,
+      "eos_token_id": 0,
+      "remaining_exact_cross_split_sequences": 0,
+      "splits": {
+        "train": {
+          "sequences": 1196,
+          "content_tokens": 170529,
+          "tokens_including_eos": 171725,
+          "min_sequence_length": 37,
+          "max_sequence_length": 508
+        },
+        "validation": {
+          "sequences": 206,
+          "content_tokens": 34542,
+          "tokens_including_eos": 34748,
+          "min_sequence_length": 45,
+          "max_sequence_length": 483
+        },
+        "test": {
+          "sequences": 234,
+          "content_tokens": 35039,
+          "tokens_including_eos": 35273,
+          "min_sequence_length": 42,
+          "max_sequence_length": 423
+        }
+      }
+    },
+    "splits": {
+      "train": {
+        "source_documents": 11,
+        "retained_documents": 11,
+        "source_pages": 650,
+        "candidate_blocks": 1218,
+        "retained_blocks": 1186,
+        "words": 115228,
+        "first_date": "2020-04-17",
+        "last_date": "2024-12-12"
+      },
+      "validation": {
+        "source_documents": 3,
+        "retained_documents": 3,
+        "source_pages": 90,
+        "candidate_blocks": 222,
+        "retained_blocks": 204,
+        "words": 21542,
+        "first_date": "2025-04-24",
+        "last_date": "2025-12-18"
+      },
+      "test": {
+        "source_documents": 3,
+        "retained_documents": 3,
+        "source_pages": 89,
+        "candidate_blocks": 239,
+        "retained_blocks": 234,
+        "words": 22177,
+        "first_date": "2026-04-30",
+        "last_date": "2026-12-17"
+      }
+    },
+    "quality_filter": {
+      "source_summary_sha256": "2f554b03e1159764dbdae7efcc75423441d2c816d9526258356ec22a7de5f05c",
+      "script_sha256": "02c2bc4a1ae1666208736a498c9a505bf8ecbae2ee65fcc198be864b3a0c0272",
+      "excluded": {
+        "leading_table_note_with_source": 20,
+        "six_consecutive_numeric_cells": 6
+      },
+      "rules": {
+        "source": "\\bSources?:",
+        "footnote": "^(?:\\d+\\s+(?:Total values rounded|Hundredweight|This table excludes)|(?:p|f|FOB)\\s*=\\s*(?:preliminary|forecast|free-on-board))\\b",
+        "table": "(?:^|\\s)(?:-?\\d[\\d,.]*\\s+){5}-?\\d[\\d,.]*(?:\\s|$)"
+      },
+      "edited_splits": [
+        "train",
+        "validation"
+      ]
+    },
+    "page_joins": {
+      "count": 2,
+      "review_sha256": "3e921cad79776faadf16ddfda9d931e7f7dfdfc02e9b0be6b14881bce9caa9b2",
+      "script_sha256": "350440daeebfcfeb28f25b341402a91b3dd6345e65388646e9125f4327d836ee",
+      "parent_summary_sha256": "997e93ab4bd05c4171ae75329d4e4843cf65ac4668b4cc84b27f05ad8a698990"
+    }
+  }
+}

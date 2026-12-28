@@ -1,0 +1,74 @@
+[
+  {
+    "epoch": 1,
+    "training": {
+      "targets": 170529,
+      "nll_sum": 442921.5537109375,
+      "nll_per_token": 2.597338597604733,
+      "perplexity": 13.42795325032407,
+      "optimizer_steps": 75,
+      "seconds": 53.544971799943596,
+      "peak_allocated_bytes": 5383222784,
+      "peak_reserved_bytes": 9185525760
+    },
+    "validation": {
+      "sequences": 206,
+      "targets": 34542,
+      "nll_sum": 73919.87268066406,
+      "nll_per_token": 2.1399997881032964,
+      "perplexity": 8.499435827883497,
+      "seconds": 5.966925899963826,
+      "peak_allocated_bytes": 2794241536,
+      "peak_reserved_bytes": 9185525760
+    },
+    "checkpoint": "epoch-1"
+  },
+  {
+    "epoch": 2,
+    "training": {
+      "targets": 170529,
+      "nll_sum": 392599.3767089844,
+      "nll_per_token": 2.302244056488834,
+      "perplexity": 9.99659021641127,
+      "optimizer_steps": 75,
+      "seconds": 52.161430299980566,
+      "peak_allocated_bytes": 5752475136,
+      "peak_reserved_bytes": 9187622912
+    },
+    "validation": {
+      "sequences": 206,
+      "targets": 34542,
+      "nll_sum": 70535.87600708008,
+      "nll_per_token": 2.0420321928979237,
+      "perplexity": 7.706253891406058,
+      "seconds": 4.825715800048783,
+      "peak_allocated_bytes": 2781606912,
+      "peak_reserved_bytes": 9187622912
+    },
+    "checkpoint": "epoch-2"
+  },
+  {
+    "epoch": 3,
+    "training": {
+      "targets": 170529,
+      "nll_sum": 366939.7913208008,
+      "nll_per_token": 2.151773547729716,
+      "perplexity": 8.600097562997584,
+      "optimizer_steps": 75,
+      "seconds": 52.26746379991528,
+      "peak_allocated_bytes": 5662353408,
+      "peak_reserved_bytes": 9187622912
+    },
+    "validation": {
+      "sequences": 206,
+      "targets": 34542,
+      "nll_sum": 68694.03726196289,
+      "nll_per_token": 1.9887104759991572,
+      "perplexity": 7.306106285729142,
+      "seconds": 4.53137749992311,
+      "peak_allocated_bytes": 2812442112,
+      "peak_reserved_bytes": 9187622912
+    },
+    "checkpoint": "epoch-3"
+  }
+]

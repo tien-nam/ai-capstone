@@ -1,0 +1,131 @@
+{
+  "gpu": "NVIDIA GeForce RTX 5060 Ti",
+  "torch": "2.11.0+cu128",
+  "cuda": "12.8",
+  "training_logits_dtype": "torch.bfloat16",
+  "training_wall_seconds": 179.46895659994334,
+  "history": [
+    {
+      "epoch": 1,
+      "training": {
+        "targets": 170529,
+        "nll_sum": 442921.5537109375,
+        "nll_per_token": 2.597338597604733,
+        "perplexity": 13.42795325032407,
+        "optimizer_steps": 75,
+        "seconds": 53.544971799943596,
+        "peak_allocated_bytes": 5383222784,
+        "peak_reserved_bytes": 9185525760
+      },
+      "validation": {
+        "sequences": 206,
+        "targets": 34542,
+        "nll_sum": 73919.87268066406,
+        "nll_per_token": 2.1399997881032964,
+        "perplexity": 8.499435827883497,
+        "seconds": 5.966925899963826,
+        "peak_allocated_bytes": 2794241536,
+        "peak_reserved_bytes": 9185525760
+      },
+      "checkpoint": "epoch-1"
+    },
+    {
+      "epoch": 2,
+      "training": {
+        "targets": 170529,
+        "nll_sum": 392599.3767089844,
+        "nll_per_token": 2.302244056488834,
+        "perplexity": 9.99659021641127,
+        "optimizer_steps": 75,
+        "seconds": 52.161430299980566,
+        "peak_allocated_bytes": 5752475136,
+        "peak_reserved_bytes": 9187622912
+      },
+      "validation": {
+        "sequences": 206,
+        "targets": 34542,
+        "nll_sum": 70535.87600708008,
+        "nll_per_token": 2.0420321928979237,
+        "perplexity": 7.706253891406058,
+        "seconds": 4.825715800048783,
+        "peak_allocated_bytes": 2781606912,
+        "peak_reserved_bytes": 9187622912
+      },
+      "checkpoint": "epoch-2"
+    },
+    {
+      "epoch": 3,
+      "training": {
+        "targets": 170529,
+        "nll_sum": 366939.7913208008,
+        "nll_per_token": 2.151773547729716,
+        "perplexity": 8.600097562997584,
+        "optimizer_steps": 75,
+        "seconds": 52.26746379991528,
+        "peak_allocated_bytes": 5662353408,
+        "peak_reserved_bytes": 9187622912
+      },
+      "validation": {
+        "sequences": 206,
+        "targets": 34542,
+        "nll_sum": 68694.03726196289,
+        "nll_per_token": 1.9887104759991572,
+        "perplexity": 7.306106285729142,
+        "seconds": 4.53137749992311,
+        "peak_allocated_bytes": 2812442112,
+        "peak_reserved_bytes": 9187622912
+      },
+      "checkpoint": "epoch-3"
+    }
+  ],
+  "decision_sha256": "d614d510809585f1ac30af5c383541512958415a8846873a8aeea42ff1e5e8d7",
+  "selected": "epoch-3",
+  "validation": {
+    "baseline": {
+      "sequences": 206,
+      "targets": 34542,
+      "nll_sum": 89815.8980102539,
+      "nll_per_token": 2.600193909161424,
+      "perplexity": 13.466349030293461,
+      "seconds": 5.087511999998242,
+      "peak_allocated_bytes": 1133554688,
+      "peak_reserved_bytes": 2787115008
+    },
+    "adapted": {
+      "sequences": 206,
+      "targets": 34542,
+      "nll_sum": 68694.03726196289,
+      "nll_per_token": 1.9887104759991572,
+      "perplexity": 7.306106285729142,
+      "seconds": 4.625239900080487,
+      "peak_allocated_bytes": 1133554688,
+      "peak_reserved_bytes": 2787115008
+    },
+    "delta_nll": -0.6114834331622667,
+    "perplexity_ratio": 0.5425454419229416
+  },
+  "test": {
+    "baseline": {
+      "sequences": 234,
+      "targets": 35039,
+      "nll_sum": 94499.48504638672,
+      "nll_per_token": 2.6969800806640234,
+      "perplexity": 14.834863918000716,
+      "seconds": 5.376842799945734,
+      "peak_allocated_bytes": 1061854208,
+      "peak_reserved_bytes": 2443182080
+    },
+    "adapted": {
+      "sequences": 234,
+      "targets": 35039,
+      "nll_sum": 73932.3705444336,
+      "nll_per_token": 2.1100022987081135,
+      "perplexity": 8.248260244947616,
+      "seconds": 5.069110200041905,
+      "peak_allocated_bytes": 1061854208,
+      "peak_reserved_bytes": 2443182080
+    },
+    "delta_nll": -0.5869777819559099,
+    "perplexity_ratio": 0.5560051167668026
+  }
+}

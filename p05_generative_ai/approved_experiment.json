@@ -1,0 +1,14 @@
+{
+  "model_revision": "93efa2f097d58c2a74874c7e644dbc9b0cee75a2",
+  "corpus": "data/processed/corpus_v3_tokenized",
+  "seed": 42,
+  "micro_batch": 4,
+  "accumulation": 4,
+  "batch_size": 2,
+  "learning_rate": 0.00002,
+  "epochs": 3,
+  "max_length": 512,
+  "training_precision": "bf16_autocast_fp32_parameters",
+  "evaluation_precision": "float32",
+  "selection": "lowest_validation_nll_earliest_tie"
+}

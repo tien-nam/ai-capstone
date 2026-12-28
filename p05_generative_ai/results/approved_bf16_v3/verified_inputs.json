@@ -1,0 +1,55 @@
+{
+  "config_sha256": "720f873de1cfbe8889714c0353b233d4382d2ac6e5594ac48836a414f2b2ee5f",
+  "requirements_sha256": "d00dc65ae0efea2df52f015c3265d3bc9e75438735facf390f6c9d7a3bb51c71",
+  "requirements_matched": 150,
+  "python": "3.12.16",
+  "audit_script_sha256": "1d390af130ea72f8186bbd127aa224c9db95de2975fc1a93f4b3b53c51d12e77",
+  "model_revision": "93efa2f097d58c2a74874c7e644dbc9b0cee75a2",
+  "tokenizer_sha256": "7e0b8f35ca7f836d92d824d9e3db5747c22d9a1e2753ccf2ec9af24a8614e979",
+  "model_weights_sha256": {
+    "model.safetensors": "80521b40281d6ce74e35c9282c22539e75aa0ac8578892b2a59955ef78d55da1"
+  },
+  "artifact_sha256": {
+    "manifest.json": "3be4578caa24e69240b43b2b7211abd776922cc4421b2939bd365e6bdb8e0f55",
+    "summary.json": "5c898859de0f959aa7f0af57d7691b58e78d6f26dc63f3123a41f3e56a09f509",
+    "train.jsonl": "2300c3b0fcd55616b48ca695eed6e89f200ce95daad6958fe0dab98afaceb22e",
+    "train_tokens.jsonl": "087dfa253629d8c3d33e0b2e726e489bb92eba30f82fff9ae9e1fe5524a4efe6",
+    "validation.jsonl": "dd44596bebb7985140591a6bb2a9185afce0198bb626767065a993f7cca14829",
+    "validation_tokens.jsonl": "32ba48bde591c45e78e79c841a375070ce93c2f2df136393114089278502e8ba",
+    "test.jsonl": "10b19897391b3d054126ad791e636e1feba48135a949e0f96a9b1a39613c3e07",
+    "test_tokens.jsonl": "8b623b23e5820b1695f39f8b8cf03953267661f5138d2a72fb8a54dbf69e8238"
+  },
+  "corpus_counts": {
+    "train": {
+      "blocks": 1186,
+      "sequences": 1196,
+      "content_tokens": 170529,
+      "max_length": 508
+    },
+    "validation": {
+      "blocks": 204,
+      "sequences": 206,
+      "content_tokens": 34542,
+      "max_length": 483
+    },
+    "test": {
+      "blocks": 234,
+      "sequences": 234,
+      "content_tokens": 35039,
+      "max_length": 423
+    }
+  },
+  "leakage": {
+    "text_pairs": 0,
+    "token_pairs": 0
+  },
+  "chunk_structure_checked": {
+    "train": 1196,
+    "validation": 206,
+    "test": 234
+  },
+  "exact_tokenization_replayed": {
+    "train": 1196,
+    "validation": 206
+  }
+}

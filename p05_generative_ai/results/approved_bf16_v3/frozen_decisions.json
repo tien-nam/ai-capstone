@@ -1,0 +1,39 @@
+{
+  "configuration": {
+    "model_revision": "93efa2f097d58c2a74874c7e644dbc9b0cee75a2",
+    "corpus": "data/processed/corpus_v3_tokenized",
+    "seed": 42,
+    "micro_batch": 4,
+    "accumulation": 4,
+    "batch_size": 2,
+    "learning_rate": 2e-05,
+    "epochs": 3,
+    "max_length": 512,
+    "training_precision": "bf16_autocast_fp32_parameters",
+    "evaluation_precision": "float32",
+    "selection": "lowest_validation_nll_earliest_tie"
+  },
+  "config_sha256": "3cf2d9294bc4d8c12004c997655539c4394e99db1c38d20dda5a02774151fd2a",
+  "script_sha256": "7fa23688da2d670cd5d8081f7ca12d0287452f3fa66ef90376e25e4eb567442d",
+  "scorer_sha256": "b80494ccdd49ce4ef59d347d8a82fd5ec86bfb5a3a013aae2d2a8c1f7de58ddf",
+  "inputs": {
+    "manifest.json": "3be4578caa24e69240b43b2b7211abd776922cc4421b2939bd365e6bdb8e0f55",
+    "summary.json": "5c898859de0f959aa7f0af57d7691b58e78d6f26dc63f3123a41f3e56a09f509",
+    "train.jsonl": "2300c3b0fcd55616b48ca695eed6e89f200ce95daad6958fe0dab98afaceb22e",
+    "train_tokens.jsonl": "087dfa253629d8c3d33e0b2e726e489bb92eba30f82fff9ae9e1fe5524a4efe6",
+    "validation.jsonl": "dd44596bebb7985140591a6bb2a9185afce0198bb626767065a993f7cca14829",
+    "validation_tokens.jsonl": "32ba48bde591c45e78e79c841a375070ce93c2f2df136393114089278502e8ba",
+    "test.jsonl": "10b19897391b3d054126ad791e636e1feba48135a949e0f96a9b1a39613c3e07",
+    "test_tokens.jsonl": "8b623b23e5820b1695f39f8b8cf03953267661f5138d2a72fb8a54dbf69e8238"
+  },
+  "model_revision": "93efa2f097d58c2a74874c7e644dbc9b0cee75a2",
+  "baseline_weights": {
+    "model.safetensors": "80521b40281d6ce74e35c9282c22539e75aa0ac8578892b2a59955ef78d55da1"
+  },
+  "adapted_weights": {
+    "model.safetensors": "2f94d55a47432a47c2b0b64b9dcda7be8aee4305ddfd3decba82568aa2a2b9f1"
+  },
+  "chosen": "epoch-3",
+  "selection_rule": "lowest_validation_nll_earliest_tie",
+  "evaluation": "same sequence order, shifted targets, FP32, micro-batch 2, no generation"
+}
