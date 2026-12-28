@@ -1,0 +1,1052 @@
+{
+  "source_fingerprints": [
+    {
+      "archive_sha256": "1728ec3a7bd9763e091b3d5022422e4b9b77d5df032f56788c6ea2fca2ebbbdd",
+      "csv_sha256": "a11b38bbe9355d213dd970ee38bb9e22b58e38edfcb274ca910c42679f4ceb41",
+      "date_start": "2024-01-02",
+      "date_end": "2024-12-31",
+      "reported_rows": 36549
+    },
+    {
+      "archive_sha256": "1a73860eca0da78f12cc2506dd669c70c46204d44b80322f3ef61153bcbebdac",
+      "csv_sha256": "584429159c205ee69933f59fd55353639eff0fc12a7aa0dfb2bcb3222308c9ec",
+      "date_start": "2025-01-02",
+      "date_end": "2025-12-31",
+      "reported_rows": 32545
+    }
+  ],
+  "train_year": 2024,
+  "validation_year": 2025,
+  "eligible_train": 36223,
+  "eligible_validation": 32403,
+  "rejected_target_or_primary_key": {
+    "2024": 326,
+    "2025": 142
+  },
+  "missing_by_year": {
+    "2024": {
+      "grade": 23043,
+      "district": 25946,
+      "unit_sales": 36526,
+      "quality": 36209,
+      "condition": 35810,
+      "appearance": 34557,
+      "storage": 36544,
+      "crop": 36494,
+      "repack": 32893,
+      "transportation_mode": 36549,
+      "mostly_low_price": 31175,
+      "mostly_high_price": 32100,
+      "comment": 28958,
+      "market_tone_comments": 36549,
+      "offerings_comments": 36549,
+      "commodity_comments": 36549,
+      "low_price": 304,
+      "high_price": 5686,
+      "environment": 23651,
+      "origin": 644,
+      "properties": 6970,
+      "item_size": 1379,
+      "package": 22,
+      "variety": 1
+    },
+    "2025": {
+      "grade": 20165,
+      "district": 22841,
+      "unit_sales": 32508,
+      "quality": 32243,
+      "condition": 32093,
+      "appearance": 31258,
+      "storage": 32532,
+      "crop": 32543,
+      "repack": 29266,
+      "transportation_mode": 32535,
+      "mostly_low_price": 29483,
+      "mostly_high_price": 29888,
+      "comment": 26084,
+      "market_tone_comments": 32545,
+      "offerings_comments": 32545,
+      "commodity_comments": 32545,
+      "environment": 21435,
+      "high_price": 6503,
+      "properties": 3492,
+      "item_size": 1285,
+      "origin": 493,
+      "low_price": 137,
+      "variety": 51,
+      "package": 5
+    }
+  },
+  "legacy_historical_groups": {
+    "groups": 1314,
+    "singletons": 95,
+    "under_minimum": 0
+  },
+  "fallback_group_support": {
+    "market_package_origin_organic": {
+      "groups": 243,
+      "singletons": 7,
+      "under_minimum": 24
+    },
+    "market_package_organic": {
+      "groups": 97,
+      "singletons": 2,
+      "under_minimum": 5
+    },
+    "package_organic": {
+      "groups": 28,
+      "singletons": 1,
+      "under_minimum": 2
+    }
+  },
+  "fallback_tiers": {
+    "market_package_origin_organic": 30461,
+    "package_organic": 739,
+    "insufficient_package_organic_history": 41,
+    "market_package_organic": 1162
+  },
+  "legacy_abstention_causes": {
+    "market_package_origin_organic": 8227,
+    "package_organic": 739,
+    "insufficient_package_organic_history": 41,
+    "market_package_organic": 1159
+  },
+  "features": [
+    "location",
+    "package",
+    "origin",
+    "organic",
+    "report_month"
+  ],
+  "minimum_history": 5,
+  "common_legacy_rows": 22237,
+  "common_expanded_rows": 32362,
+  "comparison": {
+    "legacy": {
+      "scores_on_legacy_common": {
+        "n": 22237,
+        "mae": 9.308960741107164,
+        "rmse": 12.046998570055791,
+        "r_squared": -1.8515362681431298
+      },
+      "scores_on_own_coverage": {
+        "n": 22237,
+        "mae": 9.308960741107164,
+        "rmse": 12.046998570055791,
+        "r_squared": -1.8515362681431298
+      },
+      "coverage": 0.6862636175662747
+    },
+    "hierarchical_median": {
+      "scores_on_legacy_common": {
+        "n": 22237,
+        "mae": 8.192892926204074,
+        "rmse": 9.92480541073611,
+        "r_squared": -0.9353752515859062
+      },
+      "scores_on_own_coverage": {
+        "n": 32362,
+        "mae": 7.9528802298992645,
+        "rmse": 9.684305607709645,
+        "r_squared": -0.81382685798709
+      },
+      "coverage": 0.9987346850600253,
+      "scores_on_expanded_common": {
+        "n": 32362,
+        "mae": 7.9528802298992645,
+        "rmse": 9.684305607709645,
+        "r_squared": -0.81382685798709
+      }
+    },
+    "random_forest": {
+      "scores_on_legacy_common": {
+        "n": 22237,
+        "mae": 8.700566760392661,
+        "rmse": 11.492415182353437,
+        "r_squared": -1.5950384465881253
+      },
+      "scores_on_own_coverage": {
+        "n": 32362,
+        "mae": 8.72354874143062,
+        "rmse": 11.51373116868825,
+        "r_squared": -1.5638406339362985
+      },
+      "coverage": 0.9987346850600253,
+      "scores_on_expanded_common": {
+        "n": 32362,
+        "mae": 8.72354874143062,
+        "rmse": 11.51373116868825,
+        "r_squared": -1.5638406339362985
+      }
+    },
+    "hist_gradient_boosting": {
+      "scores_on_legacy_common": {
+        "n": 22237,
+        "mae": 8.361370590064118,
+        "rmse": 11.054665775709363,
+        "r_squared": -1.4011119854192957
+      },
+      "scores_on_own_coverage": {
+        "n": 32362,
+        "mae": 8.315077478192531,
+        "rmse": 11.043601243682573,
+        "r_squared": -1.3587411857673732
+      },
+      "coverage": 0.9987346850600253,
+      "scores_on_expanded_common": {
+        "n": 32362,
+        "mae": 8.315077478192531,
+        "rmse": 11.043601243682573,
+        "r_squared": -1.3587411857673732
+      }
+    }
+  },
+  "slices": {
+    "location": {
+      "Columbia, South Carolina": {
+        "eligible": 5117,
+        "legacy_abstentions": 2442,
+        "legacy_on_common": {
+          "n": 2675,
+          "mae": 9.950093457943925,
+          "rmse": 12.537245445650571,
+          "r_squared": -5.535320960118907
+        },
+        "hierarchical_on_common": {
+          "n": 2675,
+          "mae": 9.474018691588785,
+          "rmse": 10.294195805876223,
+          "r_squared": -3.406030652823681
+        }
+      },
+      "Boston, Massachusetts": {
+        "eligible": 5110,
+        "legacy_abstentions": 1162,
+        "legacy_on_common": {
+          "n": 3948,
+          "mae": 6.429457953394124,
+          "rmse": 8.183584868311636,
+          "r_squared": -0.308766485036706
+        },
+        "hierarchical_on_common": {
+          "n": 3948,
+          "mae": 7.177558257345491,
+          "rmse": 8.899664451855648,
+          "r_squared": -0.5478263965906631
+        }
+      },
+      "Chicago, Illinois": {
+        "eligible": 3966,
+        "legacy_abstentions": 479,
+        "legacy_on_common": {
+          "n": 3487,
+          "mae": 7.892776025236593,
+          "rmse": 10.504538040468407,
+          "r_squared": -0.9982002905689866
+        },
+        "hierarchical_on_common": {
+          "n": 3487,
+          "mae": 7.65983940349871,
+          "rmse": 9.647983178324592,
+          "r_squared": -0.6856141824639994
+        }
+      },
+      "Detroit, Michigan": {
+        "eligible": 3604,
+        "legacy_abstentions": 1920,
+        "legacy_on_common": {
+          "n": 1684,
+          "mae": 10.913004750593824,
+          "rmse": 14.341768104091766,
+          "r_squared": -3.191461347275803
+        },
+        "hierarchical_on_common": {
+          "n": 1684,
+          "mae": 8.105700712589073,
+          "rmse": 10.155413472766648,
+          "r_squared": -1.1016253288174047
+        }
+      },
+      "Philadelphia, Pennsylvania": {
+        "eligible": 3309,
+        "legacy_abstentions": 760,
+        "legacy_on_common": {
+          "n": 2549,
+          "mae": 8.871027854060415,
+          "rmse": 11.737182394802023,
+          "r_squared": -2.738566937827297
+        },
+        "hierarchical_on_common": {
+          "n": 2549,
+          "mae": 7.631424087877599,
+          "rmse": 9.293762382545875,
+          "r_squared": -1.3440160598034705
+        }
+      },
+      "New York, New York": {
+        "eligible": 2538,
+        "legacy_abstentions": 380,
+        "legacy_on_common": {
+          "n": 2158,
+          "mae": 6.766450417052827,
+          "rmse": 9.169144776950892,
+          "r_squared": -0.6176747322193348
+        },
+        "hierarchical_on_common": {
+          "n": 2158,
+          "mae": 6.846153846153846,
+          "rmse": 8.62438296136708,
+          "r_squared": -0.43116467297574745
+        }
+      },
+      "Los Angeles, California": {
+        "eligible": 2505,
+        "legacy_abstentions": 1088,
+        "legacy_on_common": {
+          "n": 1417,
+          "mae": 12.624206069160197,
+          "rmse": 14.39060282063557,
+          "r_squared": -8.991072288102442
+        },
+        "hierarchical_on_common": {
+          "n": 1417,
+          "mae": 6.206422018348624,
+          "rmse": 7.291769414875769,
+          "r_squared": -1.565192614178744
+        }
+      },
+      "Baltimore, Maryland": {
+        "eligible": 1763,
+        "legacy_abstentions": 865,
+        "legacy_on_common": {
+          "n": 898,
+          "mae": 13.28173719376392,
+          "rmse": 15.434573460463973,
+          "r_squared": -18.696825277694387
+        },
+        "hierarchical_on_common": {
+          "n": 898,
+          "mae": 10.173719376391983,
+          "rmse": 11.092243322041195,
+          "r_squared": -9.17292268522392
+        }
+      },
+      "Atlanta, Georgia": {
+        "eligible": 1524,
+        "legacy_abstentions": 215,
+        "legacy_on_common": {
+          "n": 1309,
+          "mae": 11.778456837280366,
+          "rmse": 13.786435162855481,
+          "r_squared": -5.328704767538975
+        },
+        "hierarchical_on_common": {
+          "n": 1309,
+          "mae": 12.794117647058824,
+          "rmse": 14.052439848617281,
+          "r_squared": -5.575281355756091
+        }
+      },
+      "Miami, Florida": {
+        "eligible": 1471,
+        "legacy_abstentions": 504,
+        "legacy_on_common": {
+          "n": 967,
+          "mae": 18.281282316442606,
+          "rmse": 19.631770464790307,
+          "r_squared": -18.360477988083606
+        },
+        "hierarchical_on_common": {
+          "n": 967,
+          "mae": 10.417786970010342,
+          "rmse": 11.309685976967774,
+          "r_squared": -5.425371359931324
+        }
+      },
+      "San Francisco, California": {
+        "eligible": 1319,
+        "legacy_abstentions": 174,
+        "legacy_on_common": {
+          "n": 1145,
+          "mae": 7.841048034934498,
+          "rmse": 11.43823359496237,
+          "r_squared": 0.1669067948624845
+        },
+        "hierarchical_on_common": {
+          "n": 1145,
+          "mae": 8.006113537117903,
+          "rmse": 11.341118141466033,
+          "r_squared": 0.18099336857622594
+        }
+      },
+      "Asheville, North Carolina": {
+        "eligible": 177,
+        "legacy_abstentions": 177,
+        "legacy_on_common": null,
+        "hierarchical_on_common": null
+      }
+    },
+    "origin": {
+      "Canada": {
+        "eligible": 8799,
+        "legacy_abstentions": 2332,
+        "legacy_on_common": {
+          "n": 6467,
+          "mae": 6.285951755064172,
+          "rmse": 7.804365449614104,
+          "r_squared": -0.04568874680885315
+        },
+        "hierarchical_on_common": {
+          "n": 6467,
+          "mae": 5.906912014844596,
+          "rmse": 7.30224043180943,
+          "r_squared": 0.08453974119654362
+        }
+      },
+      "Mexico": {
+        "eligible": 7404,
+        "legacy_abstentions": 1604,
+        "legacy_on_common": {
+          "n": 5800,
+          "mae": 9.208855172413793,
+          "rmse": 12.107762837577985,
+          "r_squared": -1.0778436643190732
+        },
+        "hierarchical_on_common": {
+          "n": 5800,
+          "mae": 7.766096551724138,
+          "rmse": 10.10273043836887,
+          "r_squared": -0.44664705684343664
+        }
+      },
+      "Florida": {
+        "eligible": 5423,
+        "legacy_abstentions": 1248,
+        "legacy_on_common": {
+          "n": 4175,
+          "mae": 15.058323353293414,
+          "rmse": 17.576856892049637,
+          "r_squared": -9.3719503186002
+        },
+        "hierarchical_on_common": {
+          "n": 4175,
+          "mae": 12.557125748502994,
+          "rmse": 13.360253637020106,
+          "r_squared": -4.992491137139197
+        }
+      },
+      "None": {
+        "eligible": 2762,
+        "legacy_abstentions": 265,
+        "legacy_on_common": {
+          "n": 2497,
+          "mae": 6.004805766920304,
+          "rmse": 7.106338723989456,
+          "r_squared": -2.0388751867351225
+        },
+        "hierarchical_on_common": {
+          "n": 2497,
+          "mae": 8.09851822186624,
+          "rmse": 9.32247500657942,
+          "r_squared": -4.229781082627829
+        }
+      },
+      "California": {
+        "eligible": 1762,
+        "legacy_abstentions": 1064,
+        "legacy_on_common": {
+          "n": 698,
+          "mae": 12.4695558739255,
+          "rmse": 15.013982857060006,
+          "r_squared": -6.182330680844721
+        },
+        "hierarchical_on_common": {
+          "n": 698,
+          "mae": 7.890401146131805,
+          "rmse": 9.475329904063022,
+          "r_squared": -1.8606336622163724
+        }
+      },
+      "Georgia": {
+        "eligible": 1264,
+        "legacy_abstentions": 641,
+        "legacy_on_common": {
+          "n": 623,
+          "mae": 12.7223113964687,
+          "rmse": 14.310027464519871,
+          "r_squared": -14.222216050926722
+        },
+        "hierarchical_on_common": {
+          "n": 623,
+          "mae": 11.009630818619582,
+          "rmse": 12.051055114553115,
+          "r_squared": -9.795607650652922
+        }
+      },
+      "North Carolina": {
+        "eligible": 1161,
+        "legacy_abstentions": 935,
+        "legacy_on_common": {
+          "n": 226,
+          "mae": 6.517699115044247,
+          "rmse": 9.922933123321528,
+          "r_squared": -0.5133467099339917
+        },
+        "hierarchical_on_common": {
+          "n": 226,
+          "mae": 3.3451327433628317,
+          "rmse": 4.0319520294941,
+          "r_squared": 0.75014443839943
+        }
+      },
+      "Tennessee": {
+        "eligible": 614,
+        "legacy_abstentions": 214,
+        "legacy_on_common": {
+          "n": 400,
+          "mae": 8.185,
+          "rmse": 9.586448768965493,
+          "r_squared": -5.7183549899457695
+        },
+        "hierarchical_on_common": {
+          "n": 400,
+          "mae": 7.1275,
+          "rmse": 7.743222843235238,
+          "r_squared": -3.3831966192565117
+        }
+      },
+      "Michigan": {
+        "eligible": 499,
+        "legacy_abstentions": 330,
+        "legacy_on_common": {
+          "n": 169,
+          "mae": 6.488165680473373,
+          "rmse": 7.431243017225657,
+          "r_squared": -4.182075873092536
+        },
+        "hierarchical_on_common": {
+          "n": 169,
+          "mae": 7.511834319526627,
+          "rmse": 8.184177981371692,
+          "r_squared": -5.285371767639681
+        }
+      },
+      "N/A": {
+        "eligible": 493,
+        "legacy_abstentions": 34,
+        "legacy_on_common": {
+          "n": 459,
+          "mae": 9.832244008714596,
+          "rmse": 11.76587140196146,
+          "r_squared": -3.2483453980915007
+        },
+        "hierarchical_on_common": {
+          "n": 459,
+          "mae": 10.74400871459695,
+          "rmse": 11.976283753695034,
+          "r_squared": -3.401652753821944
+        }
+      },
+      "South Carolina": {
+        "eligible": 450,
+        "legacy_abstentions": 273,
+        "legacy_on_common": {
+          "n": 177,
+          "mae": 6.584745762711864,
+          "rmse": 7.691895360526438,
+          "r_squared": -3.7224336126489463
+        },
+        "hierarchical_on_common": {
+          "n": 177,
+          "mae": 5.528248587570621,
+          "rmse": 6.3295781314424024,
+          "r_squared": -2.1977805491367035
+        }
+      },
+      "Alabama": {
+        "eligible": 339,
+        "legacy_abstentions": 297,
+        "legacy_on_common": {
+          "n": 42,
+          "mae": 6.404761904761905,
+          "rmse": 9.025097282156073,
+          "r_squared": -4.769202971290905
+        },
+        "hierarchical_on_common": {
+          "n": 42,
+          "mae": 3.4047619047619047,
+          "rmse": 3.9910614413425693,
+          "r_squared": -0.1282071873117847
+        }
+      },
+      "Maine": {
+        "eligible": 223,
+        "legacy_abstentions": 14,
+        "legacy_on_common": {
+          "n": 209,
+          "mae": 14.688995215311005,
+          "rmse": 15.014506541960165,
+          "r_squared": -31.681220794392523
+        },
+        "hierarchical_on_common": {
+          "n": 209,
+          "mae": 4.425837320574162,
+          "rmse": 4.659198855092136,
+          "r_squared": -2.147013726635514
+        }
+      },
+      "New Jersey": {
+        "eligible": 213,
+        "legacy_abstentions": 34,
+        "legacy_on_common": {
+          "n": 179,
+          "mae": 17.0,
+          "rmse": 21.70047498386014,
+          "r_squared": -5.4929834994973765
+        },
+        "hierarchical_on_common": {
+          "n": 179,
+          "mae": 8.768156424581006,
+          "rmse": 9.936881810292999,
+          "r_squared": -0.36146370526308536
+        }
+      },
+      "Arkansas": {
+        "eligible": 200,
+        "legacy_abstentions": 158,
+        "legacy_on_common": {
+          "n": 42,
+          "mae": 7.904761904761905,
+          "rmse": 9.535647404794885,
+          "r_squared": -27.11533742331288
+        },
+        "hierarchical_on_common": {
+          "n": 42,
+          "mae": 6.833333333333333,
+          "rmse": 7.066015244009273,
+          "r_squared": -14.43803680981595
+        }
+      },
+      "Delaware": {
+        "eligible": 164,
+        "legacy_abstentions": 164,
+        "legacy_on_common": null,
+        "hierarchical_on_common": null
+      },
+      "Ohio": {
+        "eligible": 151,
+        "legacy_abstentions": 124,
+        "legacy_on_common": {
+          "n": 27,
+          "mae": 2.9444444444444446,
+          "rmse": 3.2899960598873177,
+          "r_squared": -0.6582431438478513
+        },
+        "hierarchical_on_common": {
+          "n": 27,
+          "mae": 2.6481481481481484,
+          "rmse": 3.1520128783342853,
+          "r_squared": -0.522065777030577
+        }
+      },
+      "N Carolina-S Carolina": {
+        "eligible": 137,
+        "legacy_abstentions": 137,
+        "legacy_on_common": null,
+        "hierarchical_on_common": null
+      },
+      "Guatemala": {
+        "eligible": 118,
+        "legacy_abstentions": 118,
+        "legacy_on_common": null,
+        "hierarchical_on_common": null
+      },
+      "Massachusetts": {
+        "eligible": 73,
+        "legacy_abstentions": 73,
+        "legacy_on_common": null,
+        "hierarchical_on_common": null
+      },
+      "Kentucky": {
+        "eligible": 34,
+        "legacy_abstentions": 34,
+        "legacy_on_common": null,
+        "hierarchical_on_common": null
+      },
+      "Virginia": {
+        "eligible": 26,
+        "legacy_abstentions": 2,
+        "legacy_on_common": {
+          "n": 24,
+          "mae": 5.375,
+          "rmse": 6.201478318379686,
+          "r_squared": -2.1399007795889435
+        },
+        "hierarchical_on_common": {
+          "n": 24,
+          "mae": 5.375,
+          "rmse": 6.201478318379686,
+          "r_squared": -2.1399007795889435
+        }
+      },
+      "New Hampshire": {
+        "eligible": 23,
+        "legacy_abstentions": 23,
+        "legacy_on_common": null,
+        "hierarchical_on_common": null
+      },
+      "Texas": {
+        "eligible": 20,
+        "legacy_abstentions": 0,
+        "legacy_on_common": {
+          "n": 20,
+          "mae": 0.0,
+          "rmse": 0.0,
+          "r_squared": null
+        },
+        "hierarchical_on_common": {
+          "n": 20,
+          "mae": 0.0,
+          "rmse": 0.0,
+          "r_squared": null
+        }
+      },
+      "Oregon": {
+        "eligible": 15,
+        "legacy_abstentions": 15,
+        "legacy_on_common": null,
+        "hierarchical_on_common": null
+      },
+      "Iowa": {
+        "eligible": 10,
+        "legacy_abstentions": 10,
+        "legacy_on_common": null,
+        "hierarchical_on_common": null
+      },
+      "Minnesota": {
+        "eligible": 10,
+        "legacy_abstentions": 10,
+        "legacy_on_common": null,
+        "hierarchical_on_common": null
+      },
+      "New York": {
+        "eligible": 7,
+        "legacy_abstentions": 7,
+        "legacy_on_common": null,
+        "hierarchical_on_common": null
+      },
+      "Maryland": {
+        "eligible": 6,
+        "legacy_abstentions": 6,
+        "legacy_on_common": null,
+        "hierarchical_on_common": null
+      },
+      "Pennsylvania": {
+        "eligible": 2,
+        "legacy_abstentions": 0,
+        "legacy_on_common": {
+          "n": 2,
+          "mae": 2.0,
+          "rmse": 2.0,
+          "r_squared": null
+        },
+        "hierarchical_on_common": {
+          "n": 2,
+          "mae": 3.0,
+          "rmse": 3.0,
+          "r_squared": null
+        }
+      },
+      "Dominican Republic": {
+        "eligible": 1,
+        "legacy_abstentions": 0,
+        "legacy_on_common": {
+          "n": 1,
+          "mae": 0.0,
+          "rmse": 0.0,
+          "r_squared": null
+        },
+        "hierarchical_on_common": {
+          "n": 1,
+          "mae": 10.0,
+          "rmse": 10.0,
+          "r_squared": null
+        }
+      }
+    },
+    "package": {
+      "25 lb cartons loose": {
+        "eligible": 12058,
+        "legacy_abstentions": 5023,
+        "legacy_on_common": {
+          "n": 7035,
+          "mae": 13.444171997157072,
+          "rmse": 16.085872250818472,
+          "r_squared": -7.3523245272346465
+        },
+        "hierarchical_on_common": {
+          "n": 7035,
+          "mae": 11.222032693674485,
+          "rmse": 12.471061028801023,
+          "r_squared": -4.020245305554261
+        }
+      },
+      "cartons 2 layer": {
+        "eligible": 4833,
+        "legacy_abstentions": 1004,
+        "legacy_on_common": {
+          "n": 3829,
+          "mae": 10.70018281535649,
+          "rmse": 12.507545385261535,
+          "r_squared": -6.428850684683442
+        },
+        "hierarchical_on_common": {
+          "n": 3829,
+          "mae": 8.786628362496735,
+          "rmse": 10.136171327604629,
+          "r_squared": -3.8789384548991244
+        }
+      },
+      "15 lb flats": {
+        "eligible": 4719,
+        "legacy_abstentions": 926,
+        "legacy_on_common": {
+          "n": 3793,
+          "mae": 6.712855259688901,
+          "rmse": 8.291795540949378,
+          "r_squared": -0.10667158057974269
+        },
+        "hierarchical_on_common": {
+          "n": 3793,
+          "mae": 6.272438702873715,
+          "rmse": 7.783074164394021,
+          "r_squared": 0.024956647939092025
+        }
+      },
+      "5 kg/11 lb flats": {
+        "eligible": 3038,
+        "legacy_abstentions": 934,
+        "legacy_on_common": {
+          "n": 2104,
+          "mae": 4.9731463878327,
+          "rmse": 6.83895233288015,
+          "r_squared": 0.2537898124244009
+        },
+        "hierarchical_on_common": {
+          "n": 2104,
+          "mae": 4.072005703422053,
+          "rmse": 5.218411668525714,
+          "r_squared": 0.565531100714284
+        }
+      },
+      "10 lb flats": {
+        "eligible": 2189,
+        "legacy_abstentions": 297,
+        "legacy_on_common": {
+          "n": 1892,
+          "mae": 4.590909090909091,
+          "rmse": 6.1730677404104,
+          "r_squared": 0.21420450593575102
+        },
+        "hierarchical_on_common": {
+          "n": 1892,
+          "mae": 5.1022727272727275,
+          "rmse": 6.705376735651698,
+          "r_squared": 0.07284186055187314
+        }
+      },
+      "flats": {
+        "eligible": 922,
+        "legacy_abstentions": 206,
+        "legacy_on_common": {
+          "n": 716,
+          "mae": 6.083798882681564,
+          "rmse": 6.902553976366142,
+          "r_squared": -0.43133841402027695
+        },
+        "hierarchical_on_common": {
+          "n": 716,
+          "mae": 6.189944134078212,
+          "rmse": 6.887970243708396,
+          "r_squared": -0.4252965329269158
+        }
+      },
+      "cartons/flats 2 layer": {
+        "eligible": 913,
+        "legacy_abstentions": 409,
+        "legacy_on_common": {
+          "n": 504,
+          "mae": 10.890873015873016,
+          "rmse": 14.377527383065338,
+          "r_squared": -0.6364575751006432
+        },
+        "hierarchical_on_common": {
+          "n": 504,
+          "mae": 10.863095238095237,
+          "rmse": 14.305308982310207,
+          "r_squared": -0.6200589927108686
+        }
+      },
+      "11 lb flats": {
+        "eligible": 866,
+        "legacy_abstentions": 219,
+        "legacy_on_common": {
+          "n": 647,
+          "mae": 6.613214837712519,
+          "rmse": 8.564606953738434,
+          "r_squared": -0.5360149956487263
+        },
+        "hierarchical_on_common": {
+          "n": 647,
+          "mae": 4.846986089644513,
+          "rmse": 6.405778882477143,
+          "r_squared": 0.1407402512538456
+        }
+      },
+      "25 lb cartons place pack": {
+        "eligible": 812,
+        "legacy_abstentions": 157,
+        "legacy_on_common": {
+          "n": 655,
+          "mae": 12.558015267175573,
+          "rmse": 15.518678723170252,
+          "r_squared": -14.606998909704565
+        },
+        "hierarchical_on_common": {
+          "n": 655,
+          "mae": 11.86412213740458,
+          "rmse": 12.57314477231726,
+          "r_squared": -9.24466468204097
+        }
+      },
+      "cartons 10 1-lb containers with lids": {
+        "eligible": 579,
+        "legacy_abstentions": 219,
+        "legacy_on_common": {
+          "n": 360,
+          "mae": 2.2666666666666666,
+          "rmse": 3.6101708177499487,
+          "r_squared": 0.8951061392703967
+        },
+        "hierarchical_on_common": {
+          "n": 360,
+          "mae": 3.522222222222222,
+          "rmse": 5.058546124025053,
+          "r_squared": 0.7940574925317337
+        }
+      },
+      "10 lb cartons": {
+        "eligible": 553,
+        "legacy_abstentions": 381,
+        "legacy_on_common": {
+          "n": 172,
+          "mae": 5.046511627906977,
+          "rmse": 6.135343662784108,
+          "r_squared": -0.319840379070079
+        },
+        "hierarchical_on_common": {
+          "n": 172,
+          "mae": 5.046511627906977,
+          "rmse": 6.135343662784108,
+          "r_squared": -0.319840379070079
+        }
+      },
+      "flats 2 layer": {
+        "eligible": 494,
+        "legacy_abstentions": 0,
+        "legacy_on_common": {
+          "n": 494,
+          "mae": 5.566801619433198,
+          "rmse": 6.644531403406128,
+          "r_squared": -0.8804270576917439
+        },
+        "hierarchical_on_common": {
+          "n": 494,
+          "mae": 9.259109311740891,
+          "rmse": 9.824574657789402,
+          "r_squared": -3.1110739552892133
+        }
+      },
+      "20 lb cartons": {
+        "eligible": 294,
+        "legacy_abstentions": 280,
+        "legacy_on_common": {
+          "n": 14,
+          "mae": 1.7142857142857142,
+          "rmse": 1.9639610121239315,
+          "r_squared": -3.2
+        },
+        "hierarchical_on_common": {
+          "n": 14,
+          "mae": 1.7142857142857142,
+          "rmse": 1.9639610121239315,
+          "r_squared": -3.2
+        }
+      },
+      "bushel baskets": {
+        "eligible": 57,
+        "legacy_abstentions": 38,
+        "legacy_on_common": {
+          "n": 19,
+          "mae": 1.0,
+          "rmse": 1.0,
+          "r_squared": null
+        },
+        "hierarchical_on_common": {
+          "n": 19,
+          "mae": 1.0,
+          "rmse": 1.0,
+          "r_squared": null
+        }
+      },
+      "flats 1 layer": {
+        "eligible": 26,
+        "legacy_abstentions": 26,
+        "legacy_on_common": null,
+        "hierarchical_on_common": null
+      },
+      "15 lb cartons": {
+        "eligible": 23,
+        "legacy_abstentions": 23,
+        "legacy_on_common": null,
+        "hierarchical_on_common": null
+      },
+      "cartons 8 1-lb containers with lids": {
+        "eligible": 9,
+        "legacy_abstentions": 9,
+        "legacy_on_common": null,
+        "hierarchical_on_common": null
+      },
+      "20 lb cartons loose": {
+        "eligible": 8,
+        "legacy_abstentions": 5,
+        "legacy_on_common": {
+          "n": 3,
+          "mae": 5.0,
+          "rmse": 5.0,
+          "r_squared": null
+        },
+        "hierarchical_on_common": {
+          "n": 3,
+          "mae": 5.0,
+          "rmse": 5.0,
+          "r_squared": null
+        }
+      },
+      "12 lb flats": {
+        "eligible": 5,
+        "legacy_abstentions": 5,
+        "legacy_on_common": null,
+        "hierarchical_on_common": null
+      },
+      "13 lb flats": {
+        "eligible": 5,
+        "legacy_abstentions": 5,
+        "legacy_on_common": null,
+        "hierarchical_on_common": null
+      }
+    }
+  },
+  "scikit_learn": "1.10.0",
+  "script_sha256": "17af3bf26979ae5e89f9b96411e78d47fb692ae69c1269b5de1e898b2e50b9fd"
+}

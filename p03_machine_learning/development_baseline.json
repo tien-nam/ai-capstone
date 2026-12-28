@@ -1,0 +1,28 @@
+{
+  "scope": "exploratory tomato development baseline",
+  "sources": [
+    {
+      "archive_sha256": "1728ec3a7bd9763e091b3d5022422e4b9b77d5df032f56788c6ea2fca2ebbbdd",
+      "csv_sha256": "a11b38bbe9355d213dd970ee38bb9e22b58e38edfcb274ca910c42679f4ceb41",
+      "date_start": "2024-01-02",
+      "date_end": "2024-12-31",
+      "reported_rows": 36549
+    },
+    {
+      "archive_sha256": "1a73860eca0da78f12cc2506dd669c70c46204d44b80322f3ef61153bcbebdac",
+      "csv_sha256": "584429159c205ee69933f59fd55353639eff0fc12a7aa0dfb2bcb3222308c9ec",
+      "date_start": "2025-01-02",
+      "date_end": "2025-12-31",
+      "reported_rows": 32545
+    }
+  ],
+  "rows_after_exact_deduplication": 69094,
+  "candidate_validation_rows": 32403,
+  "abstentions": 10166,
+  "metrics": {
+    "n": 22237,
+    "mae": 9.308960741107164,
+    "rmse": 12.046998570055791,
+    "r_squared": -1.8515362681431298
+  }
+}
